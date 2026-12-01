@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-grey: #D8DCDF;
+  --color-brand-black: #000000;
+  --color-brand-white: #FFFFFF;
+  --color-dark-navy: #292D39;
+  --color-dark-grey: #55585C;
+  --color-soft-grey: #F0F1F2;
+}
+
+@layer base {
+  :root {
+    --brand-light-grey: #D8DCDF;
+    --brand-black: #000000;
+    --brand-white: #FFFFFF;
+    --brand-dark-navy: #292D39;
+    --brand-dark-grey: #55585C;
+    --brand-soft-grey: #F0F1F2;
+
+    --main-heading: #292D39;
+    --body-text: #55585C;
+    --border-color: #D8DCDF;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: #55585C;
+    background-color: #FFFFFF;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+    color: #292D39;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Custom Minimalist Monochrome Utilities */
+.shadow-soft {
+  box-shadow: 0 10px 30px -10px rgba(41, 45, 57, 0.05), 0 4px 6px -2px rgba(41, 45, 57, 0.02);
+}
+
+.shadow-card {
+  box-shadow: 0 12px 35px -5px rgba(41, 45, 57, 0.08), 0 4px 12px -2px rgba(41, 45, 57, 0.03);
+}
+
+.shadow-card-hover {
+  box-shadow: 0 20px 40px -10px rgba(41, 45, 57, 0.14), 0 8px 16px -4px rgba(41, 45, 57, 0.04);
+}
+
+.shadow-dark-glow {
+  box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.25);
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}

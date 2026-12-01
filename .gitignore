@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+vendor/
+
+# Build & Archives
+frontend/dist/
+*.zip
+
+# Environment & Local DB
+.env
+.env.local
+.env.*.local
+*.sqlite
+*.db
+*.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
